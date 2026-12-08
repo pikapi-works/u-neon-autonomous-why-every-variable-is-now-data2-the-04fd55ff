@@ -1,0 +1,1 @@
+I renamed every variable to data2 because names are just opinions, and now the codebase finally agrees with itself: everything is data, and the 2 proves I thought about it.
